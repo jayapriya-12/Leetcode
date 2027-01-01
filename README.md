@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/jayapriya-12/Leetcode/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [1678-goal-parser-interpretation](https://github.com/jayapriya-12/Leetcode/tree/master/1678-goal-parser-interpretation) |
 | [1768-merge-strings-alternately](https://github.com/jayapriya-12/Leetcode/tree/master/1768-merge-strings-alternately) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/jayapriya-12/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Linked List
 |  |
 | ------- |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/jayapriya-12/Leetcode/tree/master/0155-min-stack) |
 | [0394-decode-string](https://github.com/jayapriya-12/Leetcode/tree/master/0394-decode-string) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/jayapriya-12/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## String Matching
 |  |
 | ------- |
@@ -140,5 +142,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/jayapriya-12/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1929-concatenation-of-array](https://github.com/jayapriya-12/Leetcode/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
